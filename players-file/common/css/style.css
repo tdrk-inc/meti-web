@@ -1653,4 +1653,111 @@ img {
 .swiper-button-prev:after {
   content: none;
 }
+.header-nav__item--contact {
+  position: relative;
+}
+.header-nav__link--contact,
+.header-nav__link--casebook {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+  color: #565656;
+}
+.header-nav__link--casebook {
+  background: url("../img/icon_blank.svg") no-repeat center right/18px;
+  padding-right: 28px;
+}
+.header-nav__note {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-size: 10px;
+  line-height: 1;
+  color: #888;
+}
+@media (769px <= width < 1100px) {
+  .header-nav__list {
+    -moz-column-gap: 20px;
+         column-gap: 20px;
+  }
+}
+@media (width < 769px) {
+  .header-nav__list {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 6px 16px;
+    max-width: 220px;
+  }
+  .header-nav__item--contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+  }
+  .header-nav__note {
+    position: static;
+    transform: none;
+    font-size: 9px;
+  }
+  .header-nav__link--terms,
+  .header-nav__link--contact,
+  .header-nav__link--casebook {
+    font-size: 11px;
+  }
+}
+@media (width < 375px) {
+  .header-logo__image--meti {
+    width: 100px;
+  }
+  .header-nav__list {
+    gap: 5px 10px;
+    max-width: 196px;
+  }
+  .header-nav__link--terms,
+  .header-nav__link--contact {
+    font-size: 10px;
+    letter-spacing: 0;
+  }
+  .header-nav__note {
+    font-size: 8px;
+    letter-spacing: 0;
+  }
+  .header-nav__link--casebook {
+    font-size: 10px;
+    letter-spacing: 0;
+    background-size: 14px;
+    padding-right: 20px;
+  }
+}
+.collab-contact {
+  margin-top: 64px;
+  text-align: center;
+}
+.collab-contact__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: min(360px, 100% - 40px);
+  min-height: 60px;
+  padding: 12px 24px;
+  border: 2px solid #e75e02;
+  border-radius: 30px;
+  background-color: #e75e02;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  transition: all 0.5s ease;
+}
+.collab-contact__button:hover {
+  opacity: 1;
+  background-color: #fff;
+  color: #e75e02;
+}
+.collab-contact__note {
+  margin-top: 12px;
+  font-size: 12px;
+  color: #565656;
+}
 /*# sourceMappingURL=style.css.map */
