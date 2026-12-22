@@ -1765,4 +1765,10 @@ img {
   background-color: #fff;
   color: #e75e02;
 }
+.collab-contact__note {
+  margin-top: 12px;
+  font-size: 12px;
+  line-height: 1.7;
+  color: #565656;
+}
 /*# sourceMappingURL=style.css.map */
