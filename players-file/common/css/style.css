@@ -1653,9 +1653,6 @@ img {
 .swiper-button-prev:after {
   content: none;
 }
-.header-nav__item--contact {
-  position: relative;
-}
 .header-nav__link--contact,
 .header-nav__link--casebook {
   font-size: 12px;
@@ -1666,16 +1663,6 @@ img {
 .header-nav__link--casebook {
   background: url("../img/icon_blank.svg") no-repeat center right/18px;
   padding-right: 28px;
-}
-.header-nav__note {
-  position: absolute;
-  top: calc(100% + 4px);
-  left: 50%;
-  transform: translateX(-50%);
-  white-space: nowrap;
-  font-size: 10px;
-  line-height: 1;
-  color: #888;
 }
 @media (769px <= width < 1100px) {
   .header-nav__list {
@@ -1692,17 +1679,6 @@ img {
   }
   .header-nav__item {
     line-height: 1;
-  }
-  .header-nav__item--contact {
-    display: flex;
-    flex-direction: row-reverse;
-    align-items: center;
-    gap: 6px;
-  }
-  .header-nav__note {
-    position: static;
-    transform: none;
-    font-size: 9px;
   }
   .header-nav__link--terms,
   .header-nav__link--contact,
@@ -1721,10 +1697,6 @@ img {
   .header-nav__link--terms,
   .header-nav__link--contact {
     font-size: 10px;
-    letter-spacing: 0;
-  }
-  .header-nav__note {
-    font-size: 8px;
     letter-spacing: 0;
   }
   .header-nav__link--casebook {
@@ -1792,10 +1764,5 @@ img {
   opacity: 1;
   background-color: #fff;
   color: #e75e02;
-}
-.collab-contact__note {
-  margin-top: 12px;
-  font-size: 12px;
-  color: #565656;
 }
 /*# sourceMappingURL=style.css.map */
