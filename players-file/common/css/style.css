@@ -1735,14 +1735,49 @@ img {
   }
 }
 .collab-contact {
-  margin-top: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  width: min(1200px, 100% - 40px);
+  margin: 0 auto 40px;
+  padding: 28px 32px;
+  background-color: #fff;
+}
+.collab-contact__title {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.collab-contact__lead {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.9;
+}
+.collab-contact__action {
+  flex: 0 0 320px;
   text-align: center;
+}
+@media (width < 769px) {
+  .collab-contact {
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 32px;
+    padding: 24px 20px;
+  }
+  .collab-contact__title {
+    font-size: 15px;
+  }
+  .collab-contact__action {
+    flex-basis: auto;
+    width: 100%;
+  }
 }
 .collab-contact__button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: min(360px, 100% - 40px);
+  width: 100%;
   min-height: 60px;
   padding: 12px 24px;
   border: 2px solid #e75e02;
