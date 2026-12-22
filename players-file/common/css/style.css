@@ -237,7 +237,7 @@ img {
 }
 @media (width < 769px) {
   .header {
-    height: 60px;
+    height: 80px;
   }
   .header__inner {
     width: 100%;
@@ -423,7 +423,7 @@ img {
 }
 @media (width < 768px) {
   .mv {
-    margin-top: 60px;
+    margin-top: 80px;
     background: none;
     min-width: 100%;
   }
@@ -1674,7 +1674,7 @@ img {
   .header-nav__list {
     flex-wrap: wrap;
     justify-content: flex-end;
-    gap: 6px 16px;
+    gap: 10px 16px;
     max-width: 220px;
   }
   .header-nav__item {
