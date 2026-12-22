@@ -237,7 +237,7 @@ img {
 }
 @media (width < 769px) {
   .header {
-    height: 100px;
+    height: 60px;
   }
   .header__inner {
     width: 100%;
@@ -423,7 +423,7 @@ img {
 }
 @media (width < 768px) {
   .mv {
-    margin-top: 100px;
+    margin-top: 60px;
     background: none;
     min-width: 100%;
   }
@@ -1670,40 +1670,74 @@ img {
          column-gap: 20px;
   }
 }
+.header-hamburger,
+.header-menu {
+  display: none;
+}
 @media (width < 769px) {
   .header-nav__list {
-    flex-wrap: wrap;
-    justify-content: flex-end;
-    gap: 10px 16px;
-    max-width: 220px;
+    gap: 0;
   }
-  .header-nav__item {
-    line-height: 1;
+  .header-nav__item--casebook,
+  .header-nav__item:has(> .header-nav__link--terms) {
+    display: none;
   }
-  .header-nav__link--terms,
-  .header-nav__link--contact,
-  .header-nav__link--casebook {
-    font-size: 11px;
+  .header-nav {
+    margin-left: auto;
+    margin-right: 8px;
   }
-}
-@media (width < 375px) {
-  .header-logo__image--meti {
-    width: 100px;
+  .header-hamburger {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 40px;
+    height: 40px;
+    margin-right: -8px;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
   }
-  .header-nav__list {
-    gap: 5px 10px;
-    max-width: 196px;
+  .header-hamburger span {
+    width: 22px;
+    height: 2px;
+    background-color: #000;
+    transition: transform 0.3s ease, opacity 0.3s ease;
   }
-  .header-nav__link--terms,
-  .header-nav__link--contact {
-    font-size: 10px;
-    letter-spacing: 0;
+  .header-hamburger[aria-expanded="true"] span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
   }
-  .header-nav__link--casebook {
-    font-size: 10px;
-    letter-spacing: 0;
-    background-size: 14px;
-    padding-right: 20px;
+  .header-hamburger[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+  }
+  .header-hamburger[aria-expanded="true"] span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+  .header-menu:not([hidden]) {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #fff;
+    box-shadow: 0 8px 16px rgb(0 0 0 / 10%);
+  }
+  .header-menu li {
+    border-top: 1px solid #eee;
+  }
+  .header-menu a {
+    display: block;
+    padding: 18px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #565656;
+  }
+  .header-menu a.header-menu__external {
+    background: url("../img/icon_blank.svg") no-repeat center right 20px/18px;
+    padding-right: 52px;
   }
 }
 .collab-contact {

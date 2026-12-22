@@ -134,7 +134,17 @@
               </li>
             </ul>
           </nav>
+          <button type="button" class="header-hamburger" aria-label="メニューを開く" aria-expanded="false" aria-controls="header-menu">
+            <span></span><span></span><span></span>
+          </button>
         </div>
+        <nav class="header-menu" id="header-menu" hidden>
+          <ul>
+            <li><!-- TODO: 問い合わせ先が決まったら href を差し替える --><a href="javascript:void(0)">問い合わせ</a></li>
+            <li><a href="https://www.meti.go.jp/policy/mono_info_service/mono/creative/art/260601_casebook01.pdf" target="_blank" rel="noopener" class="header-menu__external">ART &amp; BUSINESS CASEBOOK</a></li>
+            <li><a href="https://art-business-meti.go.jp/terms.html" target="_blank" class="header-menu__external">利用規約</a></li>
+          </ul>
+        </nav>
       </header>
 
       <section class="mv">
@@ -10853,6 +10863,25 @@
     <script src="./common/js/jquery.inview.min.js"></script>
     <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
     <script src="./common/js/script.min.js"></script>
+    <script>
+      // スマホ幅のハンバーガーメニュー
+      (function () {
+        var button = document.querySelector('.header-hamburger');
+        var menu = document.getElementById('header-menu');
+        function setOpen(open) {
+          menu.hidden = !open;
+          button.setAttribute('aria-expanded', String(open));
+          button.setAttribute('aria-label', open ? 'メニューを閉じる' : 'メニューを開く');
+        }
+        button.addEventListener('click', function () { setOpen(menu.hidden); });
+        menu.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && !menu.hidden) { setOpen(false); button.focus(); }
+        });
+        document.addEventListener('click', function (e) { if (!e.target.closest('.header')) setOpen(false); });
+        window.matchMedia('(min-width: 769px)').addEventListener('change', function () { setOpen(false); });
+      })();
+    </script>
   </body>
 </html>
 
